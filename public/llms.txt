@@ -1,0 +1,30 @@
+# Geovanne Souza Paes
+
+Software Engineer e desenvolvedor FullStack Java/Angular, baseado em Praia Grande, São Paulo, Brasil. Mais de 10 anos em software, com trajetória desde estágio em 2014.
+
+## Stack atual
+
+Java, Angular, Spring Boot, Hibernate, JPA, DB2, Docker, GCP, Dynatrace e GitLab.
+
+## Experiência e responsabilidades
+
+- Desenvolvedor FullStack na Almaviva Solutions desde março de 2022, conforme experiência registrada.
+- Função Java na SOC de 2020 a 2022.
+- Passagens por Stefanini e Cognizant.
+- Início como estagiário em 2014.
+- Experiência como líder técnico (LT), incluindo revisão de merge requests.
+- Uso prático de IA no desenvolvimento do dia a dia.
+- Observabilidade e diagnóstico com Dynatrace.
+
+## Formação e idiomas
+
+- Bacharelado em Sistemas de Informação, Universidade Santa Cecília, 2012–2015.
+- Inglês intermediário.
+
+## Foco de evolução
+
+Arquitetura de software, System Design e observabilidade. Kafka e Kubernetes são frentes de estudo, não competências consolidadas.
+
+## Contato
+
+LinkedIn: https://www.linkedin.com/in/geovanne-souza-paes-072746111/
